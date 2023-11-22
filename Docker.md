@@ -5,7 +5,7 @@ I created the container with the following code.
 `docker run -it -e "ACCEPT_EULA=Y" -e "SA_PASSWORD=k%51Q9Xu6kNU" -p 1433:1433 --name sql-server-2022 mcr.microsoft.com/mssql/server:2022-latest
 `
 
-When running it, I received the following error message: _/opt/mssql/bin/sqlservr: This program requires a machine with at least 2000 megabytes of memory.
+When running it, I received the following error message: __/opt/mssql/bin/sqlservr: This program requires a machine with at least 2000 megabytes of memory._
 
 As a solution, I had to specify the available memory in a .wslconfig file.
 
