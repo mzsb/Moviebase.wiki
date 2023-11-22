@@ -1,1 +1,6 @@
-Welcome to the Moviebase wiki!
+# Welcome!
+
+This Wiki serves the purpose of demonstrating the process of solving the [test assignment](https://github.com/SecretControlGPS/csharp-recruitment-task).
+
+### [#1](https://github.com/mzsb/Moviebase/wiki/Getting-ready) Getting ready
+
