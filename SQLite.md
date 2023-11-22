@@ -1,1 +1,1 @@
-soon
+Since the SQL Server running with Docker proved to be memory-intensive and would have hindered efficient development, I decided to use the SQLite In-Memory Database, which is recommended for testing purposes. Although this means that the stored data won't persist between two runs, I thought it would be sufficient for implementing the data access layer in a [test assignment](https://github.com/SecretControlGPS/csharp-recruitment-task).
