@@ -1,0 +1,3 @@
+With test data available, I wanted to connect the layers from backend to frontend. I extended the business logic layer to handle Data Transfer Objects. On the client side, I created the appropriate service component that queries test data from the API test endpoint over the network and displays it on a simple test UI. Initially, there was an issue with CORS, but I easily [resolved](https://github.com/mzsb/Moviebase/blob/89d717a9f9f326f34042ebb4cc7f699c35810cd3/Moviebase.API/Startup.cs#L32) it on the backend side.
+
+![TestUI](https://github.com/mzsb/Moviebase/assets/37439700/85925bc4-95e4-433c-a8bf-762e71aa4e30)
