@@ -26,3 +26,5 @@ I successfully [tested](https://github.com/mzsb/Moviebase/blob/0e51fe2c3d6ffc363
 ***
 
 Unfortunately, maintaining the database in this way put a significant strain on my computer, which would have made development much more challenging. Therefore, despite the success, I decided to use [SQLite In-Memory Database](https://www.sqlite.org/inmemorydb.html) instead.
+
+### [Next Page](https://github.com/mzsb/Moviebase/wiki/SQLite)
