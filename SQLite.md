@@ -15,3 +15,5 @@ and update the connection string.
 }`
 
 With some aesthetic changes, [testing](https://github.com/mzsb/Moviebase/blob/4260b0b700035ece22f37332257b90f2587c7b20/Moviebase.API/Controllers/TestController.cs#L12) the new solution was also successful.
+
+### [Next Page](https://github.com/mzsb/Moviebase/wiki/Integration)
