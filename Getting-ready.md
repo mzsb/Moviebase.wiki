@@ -15,3 +15,5 @@ After installing the tools, I [created](https://github.com/mzsb/Moviebase/commit
 * [Moviebase.BLL](https://github.com/mzsb/Moviebase/tree/main/Moviebase.BLL) - Class Library // Business logic of the backend
 * [Moviebase.DAL](https://github.com/mzsb/Moviebase/tree/main/Moviebase.DAL) - Class Library // Data access of the backend
 * [Moviebase.WebClient](https://github.com/mzsb/Moviebase/tree/main/Moviebase.WebClient) - Angular App // Client application for the users
+
+### [Next Page](https://github.com/mzsb/Moviebase/wiki/SSL)
